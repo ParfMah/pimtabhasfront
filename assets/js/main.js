@@ -451,7 +451,7 @@ document.addEventListener('click', (e) => {
 
 // ── WHATSAPP ─────────────────────────────────────────────────
 window.openWhatsApp = function(message = '') {
-  const phone = '+22997000000'; // À remplacer
+  const phone = '+22995711152'; // À remplacer
   const encoded = encodeURIComponent(message || 'Bonjour, je souhaite prendre contact avec PIMTABHAS.');
   window.open(`https://wa.me/${phone}?text=${encoded}`, '_blank');
 };
